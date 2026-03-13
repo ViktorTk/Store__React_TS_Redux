@@ -1,0 +1,12 @@
+:root {
+  /* скалирование величины */
+  --standart-scale-plus: scale(1.03);
+  --standart-scale-minus: scale(0.98);
+
+  /* градация z-index-ов */
+  --zi-100: 100;
+  --zi-200: 200;
+  --zi-300: 300;
+  --zi-400: 400;
+  --zi-500: 500;
+}

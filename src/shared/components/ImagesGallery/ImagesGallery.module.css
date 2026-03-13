@@ -1,0 +1,12 @@
+.image-slider {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.image {
+  height: 100%;
+  /* width: 100%; */
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}

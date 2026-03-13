@@ -1,0 +1,17 @@
+.button {
+  padding: 0.63rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  z-index: var(--zi-100);
+
+  &:hover {
+    transform: var(--standart-scale-plus);
+    color: #fbfbfb;
+    background-color: #04049f;
+  }
+
+  &:active {
+    transform: var(--standart-scale-minus);
+    opacity: 0.5;
+  }
+}

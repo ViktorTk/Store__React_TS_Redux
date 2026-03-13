@@ -1,0 +1,47 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  border: none;
+  transition: all 0.3s;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  overflow: hidden;
+}
+
+.app-wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.fixed-header {
+  background: #333;
+  padding: 1rem;
+  flex-shrink: 0;
+}
+
+.scroll-container {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+}
+
+.footer {
+  background: #333;
+  color: white;
+  padding: 2rem 1rem;
+  flex-shrink: 0;
+}
+
+.footer-content {
+  margin: 0 auto;
+  text-align: center;
+}

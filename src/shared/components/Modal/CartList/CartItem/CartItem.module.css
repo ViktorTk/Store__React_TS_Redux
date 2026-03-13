@@ -1,0 +1,21 @@
+.cart-item {
+  padding: 0.75rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.old-price {
+  text-decoration: line-through;
+  opacity: 0.85;
+}
+
+.new-price {
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border: 2px solid orange;
+}
+
+.stock {
+  padding: 0.5rem 1rem;
+  border-radius: 1.5rem;
+  background-color: orange;
+}
